@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+*.log
+bin/
+obj/
+dist/
+.vs/
+*.user
+Thumbs.db
+.DS_Store
